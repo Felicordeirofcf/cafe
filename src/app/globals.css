@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #FAF5EE;
+  color: #1C1310;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3
+           text-sm font-semibold transition active:scale-[.98] disabled:opacity-50
+           disabled:pointer-events-none;
+  }
+  .btn-primary { @apply btn bg-espresso text-cream hover:bg-espresso-800 shadow-soft; }
+  .btn-accent  { @apply btn bg-caramel text-white hover:bg-caramel-dark shadow-soft; }
+  .btn-ghost   { @apply btn border border-espresso/15 bg-white/60 text-espresso hover:bg-white; }
+  .btn-sm      { @apply px-4 py-2 text-[0.8rem]; }
+
+  .card { @apply rounded-xl2 border border-espresso/8 bg-white shadow-soft; }
+
+  .input {
+    @apply w-full rounded-xl border border-espresso/15 bg-white px-4 py-3 text-sm
+           outline-none transition placeholder:text-espresso/35
+           focus:border-caramel focus:ring-4 focus:ring-caramel/15;
+  }
+  .label { @apply mb-1.5 block text-[0.78rem] font-medium text-espresso/70; }
+
+  .badge {
+    @apply inline-flex items-center rounded-full px-2.5 py-1 text-[0.65rem]
+           font-bold uppercase tracking-[0.12em];
+  }
+  .eyebrow { @apply text-[0.7rem] font-semibold uppercase tracking-[0.24em] text-caramel-dark; }
+  .h-display { @apply font-display font-semibold tracking-tight text-espresso; }
+}
+
+.grain::before {
+  content: '';
+  position: absolute; inset: 0; pointer-events: none; opacity: .5;
+  background-image: radial-gradient(rgba(28,19,16,.05) 1px, transparent 1px);
+  background-size: 4px 4px;
+}
+
+@keyframes rise { from { opacity: 0; transform: translateY(14px);} to { opacity: 1; transform: none; } }
+.rise { animation: rise .6s cubic-bezier(.2,.7,.3,1) both; }
+.rise-2 { animation-delay: .08s; }
+.rise-3 { animation-delay: .16s; }
+.rise-4 { animation-delay: .24s; }
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: #D9CBBA; border-radius: 10px; }
