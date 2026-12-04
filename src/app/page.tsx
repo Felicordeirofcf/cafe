@@ -42,7 +42,7 @@ export default async function Home() {
               {[
                 ['250g', 'por pacote'],
                 ['100%', 'arábica'],
-                ['R$ 37', 'a partir de'],
+                ['R$ 33', 'a partir de'],
               ].map(([a, b]) => (
                 <div key={a}>
                   <dt className="font-display text-2xl font-semibold text-espresso">{a}</dt>
@@ -65,7 +65,7 @@ export default async function Home() {
             { icon: Wind, t: 'Válvula desgaseificadora', d: 'Deixa o gás da torra sair sem deixar o oxigênio entrar. É o que mantém o café vivo.' },
             { icon: CalendarClock, t: 'Torra da semana', d: 'Café de prateleira tem meses de torrado. O nosso sai com dias.' },
             { icon: MapPin, t: 'Entrega no Rio', d: 'Levo em mãos na capital e Grande Rio. Combinamos dia e hora no WhatsApp.' },
-            { icon: Truck, t: 'Frete grátis', d: 'Acima de R$ 144 para todo o Brasil, pelos Correios.' },
+            { icon: Truck, t: 'Frete grátis', d: 'Acima de R$ 180, ou sempre na assinatura mensal.' },
           ].map(({ icon: Icon, t, d }) => (
             <div key={t}>
               <Icon className="h-6 w-6 text-caramel-dark" strokeWidth={1.6} />

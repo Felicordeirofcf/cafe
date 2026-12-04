@@ -7,7 +7,7 @@ export const SITE = {
   whatsapp: process.env.NEXT_PUBLIC_STORE_WHATSAPP || '5521999999999',
   url: process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000',
   city: 'Rio de Janeiro',
-  freeShippingFromCents: 14400,
+  freeShippingFromCents: 18000,
 };
 
 export const waLink = (phone: string, text: string) =>

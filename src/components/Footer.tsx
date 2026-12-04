@@ -38,7 +38,7 @@ export function Footer() {
           <ul className="space-y-2 text-sm text-cream/60">
             <li>Entrega em mãos no Rio</li>
             <li>Correios para todo o Brasil</li>
-            <li>Frete grátis acima de R$ 144</li>
+            <li>Frete grátis acima de R$ 180</li>
             <li><Link href="/sobre" className="hover:text-cream">Como funciona</Link></li>
           </ul>
         </div>
