@@ -42,7 +42,7 @@ export default async function Home() {
               {[
                 ['250g', 'por pacote'],
                 ['100%', 'arábica'],
-                ['R$ 33', 'a partir de'],
+                ['R$ 30', 'a partir de'],
               ].map(([a, b]) => (
                 <div key={a}>
                   <dt className="font-display text-2xl font-semibold text-espresso">{a}</dt>
@@ -65,7 +65,7 @@ export default async function Home() {
             { icon: Wind, t: 'Válvula desgaseificadora', d: 'Deixa o gás da torra sair sem deixar o oxigênio entrar. É o que mantém o café vivo.' },
             { icon: CalendarClock, t: 'Torra da semana', d: 'Café de prateleira tem meses de torrado. O nosso sai com dias.' },
             { icon: MapPin, t: 'Entrega no Rio', d: 'Levo em mãos na capital e Grande Rio. Combinamos dia e hora no WhatsApp.' },
-            { icon: Truck, t: 'Frete grátis', d: 'Acima de R$ 180, ou sempre na assinatura mensal.' },
+            { icon: Truck, t: 'Frete grátis', d: 'Acima de R$ 240 para todo o Brasil, pelos Correios.' },
           ].map(({ icon: Icon, t, d }) => (
             <div key={t}>
               <Icon className="h-6 w-6 text-caramel-dark" strokeWidth={1.6} />
@@ -81,7 +81,7 @@ export default async function Home() {
         <div className="mb-10 flex flex-wrap items-end justify-between gap-4">
           <div>
             <span className="eyebrow">Escolha o seu</span>
-            <h2 className="h-display mt-2 text-3xl sm:text-4xl">Quanto maior o kit, mais barato o pacote</h2>
+            <h2 className="h-display mt-2 text-3xl sm:text-4xl">A partir de 2 pacotes, R$ 30 cada</h2>
           </div>
           <Link href="/loja" className="text-sm font-semibold text-caramel-dark hover:underline">
             Ver tudo →
@@ -118,7 +118,7 @@ export default async function Home() {
               ))}
             </ul>
             <Link href="/assinatura" className="btn-accent mt-8">
-              Assinar por R$ 149/mês <ArrowRight className="h-4 w-4" />
+              Assinar por R$ 120/mês <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
 

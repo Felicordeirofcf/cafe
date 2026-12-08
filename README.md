@@ -94,14 +94,14 @@ pedido novo e pagamento aprovado saem sozinhas.
 
 | Kit | Preço | Por pacote |
 |---|---|---|
-| 1×250g | R$ 39 | R$ 39,00 |
-| 2×250g | R$ 75 | R$ 37,50 |
-| 3×250g | R$ 105 | R$ 35,00 |
-| 4×250g | R$ 132 | R$ 33,00 |
-| Assinatura 4×250g | R$ 149/mês | R$ 37,25 · frete incluso |
+| 1×250g | R$ 32 | R$ 32,00 |
+| 2×250g | R$ 60 | R$ 30,00 |
+| 3×250g | R$ 90 | R$ 30,00 |
+| 4×250g | R$ 120 | R$ 30,00 |
+| Assinatura 4×250g | R$ 120/mês | R$ 30,00 |
 
-Escada estritamente decrescente: cada pacote a mais baixa o preço unitário.
-A assinatura custa mais por pacote que a Caixa, mas inclui o frete — entregue
-sai mais barato (R$ 149 contra R$ 132 + frete).
+Regra simples: **R$ 32 o pacote avulso, R$ 30 cada a partir de dois**.
+Custo do pacote: R$ 18,55 (R$ 16,25 + R$ 2,30 de frete do fornecedor),
+o que dá 42% de margem no avulso e 38% no preço de kit.
 
 Frete grátis a partir de R$ 180 (`SITE.freeShippingFromCents` em `src/lib/site.ts`).

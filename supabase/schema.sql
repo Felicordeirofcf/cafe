@@ -162,19 +162,19 @@ insert into products (slug, name, tagline, description, price_cents, compare_at_
 values
  ('pacote-250g','Pacote 250g','Torra fresca, moido na hora do pedido',
   'Cafe 100% arabica, torrado e moido. Embalagem com valvula desgaseificadora de 250g, com data de torra impressa. Rende cerca de 20 xicaras.',
-  3900, null, 1, 280, 30, false, false, null, 1),
- ('dupla-500g','Dupla - 2x250g','Dois pacotes, R$ 37,50 cada',
+  3200, null, 1, 280, 30, false, false, null, 1),
+ ('dupla-500g','Dupla - 2x250g','Dois pacotes, R$ 30 cada',
   'Dois pacotes de 250g de cafe 100% arabica torrado e moido. Ideal para quem toma cafe todo dia e nao quer ficar sem.',
-  7500, 7800, 2, 560, 15, false, false, 'ECONOMIA', 2),
- ('trio-750g','Trio - 3x250g','Tres pacotes, R$ 35 cada',
+  6000, 6400, 2, 560, 15, false, false, 'ECONOMIA', 2),
+ ('trio-750g','Trio - 3x250g','Tres pacotes, R$ 30 cada',
   'Tres pacotes de 250g. O formato mais pedido: cafe fresco por quase um mes inteiro, numa entrega so.',
-  10500, 11700, 3, 840, 10, false, false, 'MAIS VENDIDO', 3),
- ('caixa-1kg','Caixa - 4x250g','Quatro pacotes, R$ 33 cada',
+  9000, 9600, 3, 840, 10, false, false, 'MAIS VENDIDO', 3),
+ ('caixa-1kg','Caixa - 4x250g','Quatro pacotes, R$ 30 cada',
   'Quatro pacotes de 250g, um quilo de cafe 100% arabica torrado e moido. O menor preco por pacote da loja.',
-  13200, 15600, 4, 1120, 8, false, false, 'MELHOR PRECO', 4),
+  12000, 12800, 4, 1120, 8, false, false, 'MELHOR PRECO', 4),
  ('assinatura-mensal','Assinatura Mensal - 4x250g','Seu cafe chega todo mes, sempre fresco',
   'Um quilo de cafe por mes, torrado poucos dias antes do envio. Frete gratis, cancele quando quiser.',
-  14900, null, 4, 1120, 99, true, true, 'ASSINATURA', 5)
+  12000, null, 4, 1120, 99, false, true, 'ASSINATURA', 5)
 on conflict (slug) do nothing;
 
 insert into whatsapp_templates (key, title, body, sort) values

@@ -73,7 +73,7 @@ export default function Sobre() {
             <h3 className="font-semibold">Resto do Brasil</h3>
             <p className="mt-2 text-sm leading-relaxed text-espresso/60">
               Envio pelos Correios com cálculo de frete automático no checkout.
-              Frete grátis em pedidos acima de R$ 180.
+              Frete grátis em pedidos acima de R$ 240.
             </p>
           </div>
         </div>
