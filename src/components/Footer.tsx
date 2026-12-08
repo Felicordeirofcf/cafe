@@ -26,10 +26,9 @@ export function Footer() {
         <div>
           <h4 className="mb-3 text-[0.7rem] font-bold uppercase tracking-[0.2em] text-caramel-light">Loja</h4>
           <ul className="space-y-2 text-sm text-cream/60">
-            <li><Link href="/loja" className="hover:text-cream">Todos os kits</Link></li>
+            <li><Link href="/loja" className="hover:text-cream">Todos os combos</Link></li>
             <li><Link href="/assinatura" className="hover:text-cream">Assinatura mensal</Link></li>
-            <li><Link href="/carrinho" className="hover:text-cream">Carrinho</Link></li>
-            <li><Link href="/conta" className="hover:text-cream">Meus pedidos</Link></li>
+            <li><Link href="/sobre" className="hover:text-cream">O café</Link></li>
           </ul>
         </div>
 

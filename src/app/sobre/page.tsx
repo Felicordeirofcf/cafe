@@ -63,23 +63,23 @@ export default function Sobre() {
         <h2 className="h-display text-3xl">Entrega</h2>
         <div className="mt-6 grid gap-6 md:grid-cols-2">
           <div className="card p-6">
-            <h3 className="font-semibold">No Rio de Janeiro</h3>
+            <h3 className="font-semibold">Aqui na região</h3>
             <p className="mt-2 text-sm leading-relaxed text-espresso/60">
-              Entrego em mãos na capital e na Grande Rio. No checkout você escolhe
-              &quot;entrega em mãos&quot; e a gente combina dia, horário e valor pelo WhatsApp.
+              Entrego em mãos, sem custo de frete. Você escolhe o combo, me chama no
+              WhatsApp e a gente combina dia e horário.
             </p>
           </div>
           <div className="card p-6">
-            <h3 className="font-semibold">Resto do Brasil</h3>
+            <h3 className="font-semibold">Fora da região</h3>
             <p className="mt-2 text-sm leading-relaxed text-espresso/60">
-              Envio pelos Correios com cálculo de frete automático no checkout.
-              Frete grátis em pedidos acima de R$ 240.
+              Dá pra enviar pelos Correios. Me chama no WhatsApp que eu calculo o frete
+              até o seu CEP e te passo o valor fechado antes de você pagar.
             </p>
           </div>
         </div>
 
         <div className="mt-10 flex flex-wrap gap-3">
-          <Link href="/loja" className="btn-primary">Ver os kits</Link>
+          <Link href="/loja" className="btn-primary">Ver os combos</Link>
           <a href={waLink(SITE.whatsapp, 'Oi! Tenho uma dúvida sobre o café.')} target="_blank" rel="noreferrer" className="btn-ghost">
             Tirar dúvida no WhatsApp
           </a>

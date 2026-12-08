@@ -1,18 +1,17 @@
-'use client';
 import Link from 'next/link';
-import { useState } from 'react';
-import { Check, Plus } from 'lucide-react';
+import { MessageCircle } from 'lucide-react';
 import { PouchScene } from './art/PackShot';
 import { brl } from '@/lib/format';
-import { useCart } from '@/lib/cart';
+import { SITE, waLink } from '@/lib/site';
 import type { Product } from '@/lib/types';
 
 export function ProductCard({ p, featured = false }: { p: Product; featured?: boolean }) {
-  const add = useCart((s) => s.add);
-  const [done, setDone] = useState(false);
-
   const perUnit = Math.round(p.price_cents / p.units);
   const save = p.compare_at_cents ? p.compare_at_cents - p.price_cents : 0;
+
+  const msg = p.is_subscription
+    ? `Oi! Quero assinar o plano mensal de ${p.units}×250g (${brl(p.price_cents)}/mês).`
+    : `Oi! Quero pedir: ${p.name} — ${brl(p.price_cents)}.`;
 
   return (
     <article className={`card group relative flex flex-col overflow-hidden transition hover:-translate-y-1 hover:shadow-lift ${featured ? 'ring-2 ring-caramel' : ''}`}>
@@ -43,13 +42,14 @@ export function ProductCard({ p, featured = false }: { p: Product; featured?: bo
           {brl(perUnit)} por pacote de 250g{save > 0 && ` · economia de ${brl(save)}`}
         </p>
 
-        <button
-          onClick={() => { add(p); setDone(true); setTimeout(() => setDone(false), 1400); }}
-          disabled={p.stock <= 0}
-          className={`mt-5 w-full ${done ? 'btn bg-moss text-white' : 'btn-primary'}`}
+        <a
+          href={waLink(SITE.whatsapp, msg)}
+          target="_blank"
+          rel="noreferrer"
+          className="btn-primary mt-5 w-full"
         >
-          {p.stock <= 0 ? 'Esgotado' : done ? <><Check className="h-4 w-4" /> No carrinho</> : <><Plus className="h-4 w-4" /> Adicionar</>}
-        </button>
+          <MessageCircle className="h-4 w-4" /> Pedir no WhatsApp
+        </a>
       </div>
     </article>
   );

@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ArrowRight, Wind, MapPin, Truck, CalendarClock } from 'lucide-react';
+import { ArrowRight, Wind, MapPin, Truck, CalendarClock, MessageCircle } from 'lucide-react';
 import { getProducts } from '@/lib/products';
 import { ProductCard } from '@/components/ProductCard';
 import { PouchScene } from '@/components/art/PackShot';
@@ -29,13 +29,13 @@ export default async function Home() {
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/loja" className="btn-primary">
-                Ver os kits <ArrowRight className="h-4 w-4" />
-              </Link>
-              <a href={waLink(SITE.whatsapp, 'Oi! Quero saber do café.')}
-                target="_blank" rel="noreferrer" className="btn-ghost">
-                Falar no WhatsApp
+              <a href={waLink(SITE.whatsapp, 'Oi! Quero pedir café. Me manda os combos?')}
+                target="_blank" rel="noreferrer" className="btn-primary">
+                <MessageCircle className="h-4 w-4" /> Pedir no WhatsApp
               </a>
+              <Link href="/loja" className="btn-ghost">
+                Ver os combos <ArrowRight className="h-4 w-4" />
+              </Link>
             </div>
 
             <dl className="mt-10 grid max-w-md grid-cols-3 gap-4 border-t border-espresso/10 pt-6">
@@ -64,8 +64,8 @@ export default async function Home() {
           {[
             { icon: Wind, t: 'Válvula desgaseificadora', d: 'Deixa o gás da torra sair sem deixar o oxigênio entrar. É o que mantém o café vivo.' },
             { icon: CalendarClock, t: 'Torra da semana', d: 'Café de prateleira tem meses de torrado. O nosso sai com dias.' },
-            { icon: MapPin, t: 'Entrega no Rio', d: 'Levo em mãos na capital e Grande Rio. Combinamos dia e hora no WhatsApp.' },
-            { icon: Truck, t: 'Frete grátis', d: 'Acima de R$ 240 para todo o Brasil, pelos Correios.' },
+            { icon: MapPin, t: 'Entrega em mãos', d: 'Levo pessoalmente aqui na região. Combinamos dia e horário.' },
+            { icon: MessageCircle, t: 'Atendimento direto', d: 'Você fala comigo, não com um robô. Pedido e entrega pelo WhatsApp.' },
           ].map(({ icon: Icon, t, d }) => (
             <div key={t}>
               <Icon className="h-6 w-6 text-caramel-dark" strokeWidth={1.6} />
@@ -134,10 +134,10 @@ export default async function Home() {
         <h2 className="h-display mt-2 text-3xl sm:text-4xl">Do pedido à xícara</h2>
         <ol className="mt-10 grid gap-6 md:grid-cols-4">
           {[
-            ['Você escolhe o kit', 'Quanto mais pacotes, menor o preço por unidade.'],
-            ['Calculamos o frete', 'Correios para todo o Brasil, ou entrega em mãos no Rio.'],
-            ['Separo da torra nova', 'Nada de estoque parado: sai da torra mais recente que eu tiver.'],
-            ['Chega e você acompanha', 'Rastreio e status do pedido na sua conta, e aviso no WhatsApp.'],
+            ['Escolhe o combo', 'Quanto mais pacotes, menor o preço por unidade.'],
+            ['Clica e fala comigo', 'Cai direto no meu WhatsApp, com o pedido já escrito.'],
+            ['A gente combina tudo', 'Dia, horário, forma de pagamento. Sem cadastro e sem carrinho.'],
+            ['Separo da torra nova', 'Entrego em mãos e você toma café fresco no mesmo dia.'],
           ].map(([t, d], i) => (
             <li key={t} className="card p-6">
               <span className="font-display text-4xl font-semibold text-caramel/40">{String(i + 1).padStart(2, '0')}</span>
