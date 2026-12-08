@@ -15,7 +15,7 @@ export default async function Loja() {
           <h1 className="h-display mt-2 text-4xl sm:text-5xl">Todos os kits</h1>
           <p className="mt-4 max-w-xl leading-relaxed text-espresso/60">
             Mesmo café em todos: 100% arábica, torrado e moído. Muda só a quantidade —
-            e a partir de dois pacotes o preço cai para R$ 30 cada.
+            e cada pacote a mais derruba o preço: de R$ 33 até R$ 30.
           </p>
         </div>
       </section>

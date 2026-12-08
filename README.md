@@ -94,14 +94,14 @@ pedido novo e pagamento aprovado saem sozinhas.
 
 | Kit | Preço | Por pacote |
 |---|---|---|
-| 1×250g | R$ 32 | R$ 32,00 |
-| 2×250g | R$ 60 | R$ 30,00 |
-| 3×250g | R$ 90 | R$ 30,00 |
+| 1×250g | R$ 33 | R$ 33,00 |
+| 2×250g | R$ 64 | R$ 32,00 |
+| 3×250g | R$ 93 | R$ 31,00 |
 | 4×250g | R$ 120 | R$ 30,00 |
 | Assinatura 4×250g | R$ 120/mês | R$ 30,00 |
 
-Regra simples: **R$ 32 o pacote avulso, R$ 30 cada a partir de dois**.
+Escada estritamente decrescente: cada pacote a mais baixa R$ 1 no unitário.
 Custo do pacote: R$ 18,55 (R$ 16,25 + R$ 2,30 de frete do fornecedor),
-o que dá 42% de margem no avulso e 38% no preço de kit.
+o que dá 44% de margem no avulso e 38% na caixa de quatro.
 
 Frete grátis a partir de R$ 180 (`SITE.freeShippingFromCents` em `src/lib/site.ts`).

@@ -81,7 +81,7 @@ export default async function Home() {
         <div className="mb-10 flex flex-wrap items-end justify-between gap-4">
           <div>
             <span className="eyebrow">Escolha o seu</span>
-            <h2 className="h-display mt-2 text-3xl sm:text-4xl">A partir de 2 pacotes, R$ 30 cada</h2>
+            <h2 className="h-display mt-2 text-3xl sm:text-4xl">Quanto maior o kit, mais barato o pacote</h2>
           </div>
           <Link href="/loja" className="text-sm font-semibold text-caramel-dark hover:underline">
             Ver tudo →
